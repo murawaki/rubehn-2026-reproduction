@@ -1,0 +1,6 @@
+{
+  "similarity": "Represent the meaning of the given concept for measuring semantic similarity between concepts.",
+  "relatedness": "Represent the given concept for measuring broad semantic relatedness, including metaphorical, metonymic, and functional associations.",
+  "colexification": "Represent the given concept so that concepts that tend to be expressed by the same word across languages have similar embeddings.",
+  "shift": "Represent the given concept so that concepts between which lexical meanings tend to shift over time have similar embeddings."
+}
